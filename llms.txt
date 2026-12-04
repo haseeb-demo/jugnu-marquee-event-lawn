@@ -1,0 +1,9 @@
+# /Jugnu Marquee & Event Lawn/
+
+Canonical Origin: https://haseeb-demo.github.io/jugnu-marquee-event-lawn
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/jugnu-marquee-event-lawn/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/jugnu-marquee-event-lawn/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/jugnu-marquee-event-lawn/robots.txt): Crawler rules and permissions.
